@@ -36,17 +36,17 @@
     "url": "https://lego.abakus.no/health",
     "icon": "https://icons.duckduckgo.com/ip3/lego.abakus.no.ico",
     "slug": "lego-abakus-backend",
-    "status": "up",
-    "uptime": "92.42%",
-    "uptimeDay": "100.00%",
+    "status": "degraded",
+    "uptime": "92.43%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.81%",
-    "time": 1717,
-    "timeDay": 1181,
-    "timeWeek": 1130,
-    "timeMonth": 3625,
-    "timeYear": 1933,
+    "time": 1727,
+    "timeDay": 3923,
+    "timeWeek": 1822,
+    "timeMonth": 3712,
+    "timeYear": 1944,
     "dailyMinutesDown": {
       "2026-01-19": 49,
       "2026-01-27": 65,
@@ -65,7 +65,8 @@
       "2026-10-03": 53,
       "2026-10-02": 29,
       "2026-11-25": 199,
-      "2026-11-24": 13
+      "2026-11-24": 13,
+      "2026-12-27": 0
     }
   },
   {
